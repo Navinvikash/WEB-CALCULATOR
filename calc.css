@@ -1,5 +1,8 @@
-* { box-sizing: border-box; }
-  body {
+* {
+    box-sizing: border-box;
+}
+
+body {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -7,15 +10,17 @@
     margin: 0;
     background: #1e1e2f;
     font-family: Arial, sans-serif;
-  }
-  .calc {
+}
+
+.calc {
     background: #2b2b3d;
     border-radius: 12px;
     padding: 20px;
-    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
     width: 300px;
-  }
-  #display {
+}
+
+#display {
     width: 100%;
     height: 60px;
     font-size: 28px;
@@ -26,13 +31,15 @@
     border-radius: 8px;
     background: #111;
     color: #fff;
-  }
-  .buttons {
+}
+
+.buttons {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 10px;
-  }
-  button {
+}
+
+button {
     padding: 20px;
     font-size: 18px;
     border: none;
@@ -41,11 +48,33 @@
     color: #fff;
     cursor: pointer;
     transition: 0.2s;
-  }
-  button:hover { background: #50507a; }
-  .operator { background: #ff9500; }
-  .operator:hover { background: #ffb14d; }
-  .equal { background: #34c759; grid-column: span 2; }
-  .equal:hover { background: #5ee085; }
-  .clear { background: #ff3b30; }
-  .clear:hover { background: #ff6961; }
+}
+
+button:hover {
+    background: #50507a;
+}
+
+.operator {
+    background: #ff9500;
+}
+
+.operator:hover {
+    background: #ffb14d;
+}
+
+.equal {
+    background: #34c759;
+    grid-column: span 2;
+}
+
+.equal:hover {
+    background: #5ee085;
+}
+
+.clear {
+    background: #ff3b30;
+}
+
+.clear:hover {
+    background: #ff6961;
+}
